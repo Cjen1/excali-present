@@ -1,0 +1,11 @@
+{
+  "MPaxos": [
+    "MPaxos-1.svg",
+    "MPaxos-2.svg",
+    "MPaxos-3.svg",
+    "MPaxos-4.svg"
+  ],
+  "Paxos": [
+    "Paxos-1.svg"
+  ]
+}
